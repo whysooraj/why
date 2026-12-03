@@ -23,8 +23,8 @@ html.dark {
   --bg: #0c0c0c;
   --bg-trans: rgba(12, 12, 12, 0.88);
   --fg: #ededed;
-  --fg-muted: #999999;
-  --dim: #666666;
+  --fg-muted: #b8b8b8;
+  --dim: #8e8e8e;
   --border: #222222;
   --border-subtle: #181818;
   --card-bg: #141414;
@@ -213,13 +213,15 @@ button:active {
 }
 
 .icon-btn {
-  width: 32px;
-  height: 32px;
+  width: 34px;
+  height: 34px;
   border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
   display: grid;
   place-items: center;
-  color: var(--fg-muted);
-  transition: color 0.2s ease, background-color 0.2s ease, transform 0.15s ease;
+  color: var(--fg);
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
 }
 
 .icon-btn:hover {
@@ -339,7 +341,7 @@ h1.hero-title {
 .reach-mail {
   font-family: var(--serif);
   font-size: 26px;
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid var(--fg-muted);
   padding-bottom: 2px;
   transition: border-color 0.2s ease, color 0.2s ease;
 }
@@ -374,13 +376,14 @@ h1.hero-title {
 .resume-btn {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   font-family: var(--mono);
-  font-size: 12px;
+  font-size: 12.5px;
+  font-weight: 500;
   color: var(--fg);
-  padding: 6px 14px;
+  padding: 8px 16px;
   border-radius: 8px;
-  border: 1px solid var(--border);
+  border: 1px solid var(--fg-muted);
   background: var(--card-bg);
   transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.15s ease;
 }
