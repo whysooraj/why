@@ -30,19 +30,6 @@
     }
   });
 
-  const reveals = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('reveal-visible');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.05 });
-    reveals.forEach((el) => io.observe(el));
-  }
-
   // 1. Theme Management (with View Transitions if supported)
   const themeBtn = document.getElementById('theme-toggle');
   const html = document.documentElement;
