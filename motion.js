@@ -57,23 +57,7 @@
     const ctx = gsap.context(() => {
       prepareCasePreviews();
 
-      // A. Navigation: magnetic links + scroll border state
-      document.querySelectorAll('.nav-mark, .nav-link').forEach((el) => {
-        const xTo = gsap.quickTo(el, 'x', { duration: 0.35, ease: 'power3.out' });
-        const yTo = gsap.quickTo(el, 'y', { duration: 0.35, ease: 'power3.out' });
-        el.addEventListener('pointermove', (e) => {
-          const r = el.getBoundingClientRect();
-          const dx = ((e.clientX - r.left) / r.width - 0.5) * 10;
-          const dy = ((e.clientY - r.top) / r.height - 0.5) * 6;
-          xTo(Math.max(-6, Math.min(6, dx)));
-          yTo(Math.max(-4, Math.min(4, dy)));
-        }, sig);
-        el.addEventListener('pointerleave', () => {
-          xTo(0);
-          yTo(0);
-        }, sig);
-      });
-
+      // A. Navigation: scroll border state (links stay stiff)
       const navWrap = document.querySelector('.nav-wrap');
       if (navWrap && ScrollTrigger) {
         ScrollTrigger.create({
