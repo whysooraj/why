@@ -1057,6 +1057,46 @@ a.human-chip:hover {
   color: var(--fg-muted);
   padding: 6px 10px;
 }
+
+.chess-stats-card {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: var(--mono);
+}
+
+.chess-stats-head {
+  font-size: 11px;
+  color: var(--dim);
+  margin-bottom: 10px;
+}
+
+.chess-stats-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chess-stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 12px;
+  color: var(--fg-muted);
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 6px;
+}
+
+.chess-stat-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.chess-stat-row span:last-child {
+  color: var(--fg);
+  font-weight: 500;
+}
 footer {
   padding: 60px 0 45px;
   border-top: 1px solid var(--border);

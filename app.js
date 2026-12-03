@@ -207,4 +207,55 @@
   } else {
     reveals.forEach((el) => el.classList.add('visible'));
   }
+  // 5. Live Chess.com Stats (on human.html)
+  const chessEloEl = document.getElementById('chess-elo');
+  if (chessEloEl) {
+    const user = 'whysooraj';
+    fetch(`https://api.chess.com/pub/player/${user}/stats`)
+      .then((r) => r.json())
+      .then((d) => {
+        const rapid = d.chess_rapid?.last?.rating;
+        const blitz = d.chess_blitz?.last?.rating;
+        const bullet = d.chess_bullet?.last?.rating;
+        const parts = [];
+        if (rapid) parts.push(`${rapid} rapid`);
+        if (blitz) parts.push(`${blitz} blitz`);
+        if (!parts.length && bullet) parts.push(`${bullet} bullet`);
+        chessEloEl.textContent = parts.length ? parts.join(' / ') : 'unrated';
+      })
+      .catch(() => { chessEloEl.textContent = 'unavailable'; });
+
+    const now = new Date();
+    const yyyy = now.getFullYear();
+    const mm = String(now.getMonth() + 1).padStart(2, '0');
+    const todayStr = now.toDateString();
+    fetch(`https://api.chess.com/pub/player/${user}/games/${yyyy}/${mm}`)
+      .then((r) => r.json())
+      .then((d) => {
+        const games = d.games || [];
+        const todayCount = games.filter((g) => new Date(g.end_time * 1000).toDateString() === todayStr).length;
+        const todayEl = document.getElementById('chess-today');
+        if (todayEl) todayEl.textContent = `${todayCount} played`;
+
+        let streak = 0;
+        let streakType = null;
+        for (let i = games.length - 1; i >= 0; i--) {
+          const g = games[i];
+          const isWhite = g.white?.username?.toLowerCase() === user;
+          const res = isWhite ? g.white?.result : g.black?.result;
+          const won = res === 'win';
+          if (streakType === null) {
+            streakType = won ? 'W' : 'L';
+            streak = 1;
+          } else if ((won && streakType === 'W') || (!won && streakType === 'L')) {
+            streak++;
+          } else {
+            break;
+          }
+        }
+        const streakEl = document.getElementById('chess-streak');
+        if (streakEl) streakEl.textContent = streak ? `${streak}${streakType}` : '0';
+      })
+      .catch(() => {});
+  }
 })();
