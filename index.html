@@ -3,33 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>sooraj · systems, tools & craft</title>
-  <meta name="description" content="sooraj (whysooraj). software engineering, web dev, and ai/ml in vizag. builds tools that feel good and don't break.">
+  <title>sooraj, systems, tools and craft</title>
+  <meta name="description" content="sooraj (whysooraj). software engineering, web dev, and ai/ml in vizag. builds tools that stay snappy and don't break.">
   <link rel="icon" href="assets/avatar.jpg" type="image/jpeg">
-  
-  <!-- Fonts: Instrument Serif + Geist + Geist Mono -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="styles.css?v=shots-1">
+
+  <link rel="stylesheet" href="styles.css?v=hallmark-1">
   <link rel="alternate" type="text/markdown" href="llms.txt" title="sooraj, as plain text">
 </head>
 <body>
 
-  <!-- Sticky Minimal Navigation -->
   <header class="nav-wrap">
     <div class="nav">
-      <a href="index.html" class="nav-mark" aria-label="whysooraj home">
-        whysooraj.
-        <span class="nav-status" title="building in vizag"></span>
-      </a>
+      <a href="index.html" class="nav-mark" aria-label="whysooraj home">whysooraj.</a>
 
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="primary">
         <a href="about.html" class="nav-link">about</a>
         <a href="work.html" class="nav-link">work</a>
         <a href="human.html" class="nav-link">human</a>
-        <a href="https://blog.sooraj.fun" target="_blank" rel="noopener" class="nav-link">blog ↗</a>
+        <a href="https://blog.sooraj.fun" target="_blank" rel="noopener" class="nav-link">blog</a>
       </nav>
 
       <div class="nav-actions">
@@ -38,7 +33,7 @@
             <svg viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
           </span>
         </button>
-        <button id="theme-toggle" class="icon-btn" aria-label="toggle theme" title="toggle dark/light">
+        <button id="theme-toggle" class="icon-btn" aria-label="toggle theme" title="toggle dark or light">
           <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
         </button>
       </div>
@@ -47,412 +42,149 @@
 
   <main class="container">
 
-    <!-- Hero Section -->
-    <section class="hero reveal">
-      <div class="hero-header">
-        <div class="hero-intro">
-          <h1 class="hero-title">hey, i'm sooraj.</h1>
-          <div class="hero-bio">
-            <p>
-              i'm a cs student at SRM University-AP (2024–2028) targeting software engineering, web dev, and ai/ml roles. 
-              i build tools, fullstack apps, and local ai systems that stay snappy and don't break.
-            </p>
-            <p>
-              i'm a bit stubborn about details. i notice clunky loading states, bloated dependencies, 
-              and confusing workflows that people just tolerate, and i usually end up rewriting or fixing them.
-            </p>
-          </div>
-
-          <!-- Clean Aligned Actions & Status -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <h1 class="hero-title">hey, i’m sooraj.</h1>
+          <p class="hero-lead">
+            cs student building fast fullstack apps, developer tools, and local ai.
+          </p>
           <div class="hero-actions">
-            <div class="reach-row">
-              <a href="mailto:whysooraj.official@gmail.com" class="reach-mail">whysooraj.official@gmail.com</a>
-              <button class="copy-btn" data-copy-email="whysooraj.official@gmail.com" aria-label="copy email address" title="click to copy">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                </svg>
-              </button>
-              <a href="assets/resume-swe.pdf" class="resume-btn" download="Mouli_Sai_Santhosh_Sooraj_SWE_Resume.pdf" title="download 1-page SWE & Web Dev Resume PDF">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-                resume (swe/web)
-              </a>
-              <a href="assets/resume-ai.pdf" class="resume-btn" download="Mouli_Sai_Santhosh_Sooraj_AI_Resume.pdf" title="download 1-page AI & ML Resume PDF">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-                resume (ai/ml)
-              </a>
-            </div>
-            
-            <div class="status-pill">
-              <span class="nav-status"></span>
-              open for swe / web dev / ai roles
-            </div>
+            <a href="mailto:whysooraj.official@gmail.com" class="btn-primary">whysooraj.official@gmail.com</a>
+            <a href="assets/resume-swe.pdf" class="btn-secondary" download="Mouli_Sai_Santhosh_Sooraj_SWE_Resume.pdf">resume (swe)</a>
+            <a href="assets/resume-ai.pdf" class="btn-secondary" download="Mouli_Sai_Santhosh_Sooraj_AI_Resume.pdf">resume (ai)</a>
           </div>
         </div>
 
-        <!-- Interactive Circular Spidey Avatar (from commit 3120792) -->
         <div class="avatar-wrap">
           <div class="avatar-canvas-container" title="click to poke spidey">
-            <canvas id="avatar-canvas"></canvas>
+            <canvas id="avatar-canvas" width="88" height="88" aria-label="interactive spider-man avatar"></canvas>
           </div>
           <div id="avatar-bubble" class="speech-bubble">listening to lofi while shipping.</div>
         </div>
       </div>
     </section>
 
-    <!-- Featured Projects (Simple, Human, Recruiter-Grade) -->
-    <section id="work" class="reveal">
-      <div class="section-label">featured projects</div>
-
-      <!-- Project 0: prism -->
-      <article class="case-study">
-        <div class="case-meta">
-          <span class="case-tag">developer tooling & mcp</span>
-          <span>·</span>
-          <span>typescript · playwright · ast · mcp</span>
-          <span>·</span>
-          <span class="badge-live">v0.1.0 open source</span>
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">what i build</h2>
+        <span class="section-note">vizag, india. open for swe, web, and ai/ml roles</span>
+      </div>
+      <div class="cap-list">
+        <div class="cap-item">
+          <h3>developer tooling & mcp</h3>
+          <p>AST-backed context servers, layout inspectors, and CLI utilities that cut token waste and keep agents grounded.</p>
         </div>
-        <h2 class="case-title">
-          <a href="project-prism.html">prism: deterministic web layout inspection & codebase intelligence.</a>
-        </h2>
-        <div class="case-preview">
-          <a href="project-prism.html" aria-label="read prism case study">
-            <img src="assets/projects/prism.png" alt="prism deterministic web layout inspection and codebase intelligence preview" width="1440" height="900" loading="eager">
-          </a>
+        <div class="cap-item">
+          <h3>fullstack web systems</h3>
+          <p>Fast, accessible interfaces with crisp state handling, zero layout shift, and predictable backend APIs.</p>
         </div>
-        <div class="case-body">
-          <p>
-            ai coding agents struggle with frontend design review and deep repository navigation because they rely on raw uncomputed html, downscaled screenshots, or context-saturating file dumps.
-          </p>
-          <p>
-            <strong>prism</strong> is an open-source mcp server providing deterministic web layout inspection (exact css box models, wcag contrast audits, 8pt spacing) and structural ast codebase intelligence (symbol tracing, route analysis, depth-3 blast radius) across 70+ developer agents.
-          </p>
+        <div class="cap-item">
+          <h3>local ai & agents</h3>
+          <p>Offline-first workflows, file organizers, and model routing built to run reliably on consumer hardware.</p>
         </div>
-        <div class="case-links">
-          <a href="project-prism.html" class="text-link primary">case study ↗</a>
-          <a href="https://github.com/whysooraj/prism" target="_blank" rel="noopener" class="text-link">github ↗</a>
-        </div>
-      </article>
-
-      <!-- Project 1: dev-context -->
-      <article class="case-study">
-        <div class="case-meta">
-          <span class="case-tag">developer tooling & mcp</span>
-          <span>·</span>
-          <span>python stdlib · json-rpc 2.0 · posix flock</span>
-          <span>·</span>
-          <span class="badge-live">v1.0.0 open source</span>
-        </div>
-        <h2 class="case-title">
-          <a href="project-dev-context.html">dev-context: zero-cold-start session handoff for coding agents.</a>
-        </h2>
-        <div class="case-preview">
-          <a href="project-dev-context.html" aria-label="read dev-context case study">
-            <img src="assets/projects/dev-context.png" alt="dev-context local-first context layer and mcp server preview" width="1440" height="900" loading="lazy">
-          </a>
-        </div>
-        <div class="case-body">
-          <p>
-            every time you switch repos or hit a context window limit, coding agents wake up blind and burn minutes re-running <code>git status</code>, reading diffs, and asking what you were doing.
-          </p>
-          <p>
-            <strong>dev-context</strong> (<code>dc</code>) is a local-first context engine and zero-dependency stdio MCP server (8 primary tools + 4 aliases) for Antigravity, Claude Code, Cursor, and Codex. scans 100 repos in ~71ms P50, persists atomic goals and focus queues with POSIX <code>flock</code> + <code>os.replace</code>, and hands off exact next actions via <code>dc resume</code>.
-          </p>
-        </div>
-        <div class="case-links">
-          <a href="project-dev-context.html" class="text-link primary">case study ↗</a>
-          <a href="https://github.com/whysooraj/dev-context" target="_blank" rel="noopener" class="text-link">github ↗</a>
-          <a href="https://m8ven.ai/mcp/whysooraj/dev-context" target="_blank" rel="noopener" class="text-link">mcp listing ↗</a>
-        </div>
-      </article>
-
-      <!-- Project 1: spotify-roaster -->
-      <article class="case-study">
-        <div class="case-meta">
-          <span class="case-tag">web dev & fullstack ai</span>
-          <span>·</span>
-          <span>next.js · tailwind · spotify oauth · gemini</span>
-          <span>·</span>
-          <span class="badge-live">live deployment</span>
-        </div>
-        <h2 class="case-title">
-          <a href="https://roast.sooraj.fun" target="_blank" rel="noopener">a website that roasts your music taste.</a>
-        </h2>
-        <div class="case-preview">
-          <a href="https://roast.sooraj.fun" target="_blank" rel="noopener" aria-label="visit spotify-roaster live site">
-            <img src="assets/projects/spotify-roaster.png" alt="spotify-roaster savage ai music taste analyzer preview" width="1440" height="900" loading="lazy">
-          </a>
-        </div>
-        <div class="case-body">
-          <p>
-            most music summary apps are polite marketing campaigns. 
-            i built <strong>spotify-roaster</strong> (nokia 3310 edition) to pull a user's listening history and mood valence, and hand them a savage, sarcastic AI roast card.
-          </p>
-          <p>
-            handles token exchanges safely on the backend, fetches all stats concurrently in under 350ms, and generates shareable social cards on the fly.
-          </p>
-        </div>
-        <div class="case-links">
-          <a href="https://roast.sooraj.fun" target="_blank" rel="noopener" class="text-link primary">live site ↗</a>
-          <a href="project-spotify-roaster.html" class="text-link">case study ↗</a>
-          <a href="https://github.com/whysooraj/spotify-roaster" target="_blank" rel="noopener" class="text-link">github ↗</a>
-        </div>
-      </article>
-
-      <!-- Project 2: laya-file-organizer -->
-      <article class="case-study">
-        <div class="case-meta">
-          <span class="case-tag">local-first ai & systems</span>
-          <span>·</span>
-          <span>python · edge classification</span>
-          <span>·</span>
-          <span class="badge-live">v1.0 open source · sub-35ms</span>
-        </div>
-        <h2 class="case-title">
-          <a href="https://laya.sooraj.fun" target="_blank" rel="noopener">cleaning your downloads folder before it turns into a landfill.</a>
-        </h2>
-        <div class="case-preview">
-          <a href="https://laya.sooraj.fun" target="_blank" rel="noopener" aria-label="visit laya-file-organizer live site">
-            <img src="assets/projects/laya.png" alt="laya-file-organizer sub-35ms local file classifier preview" width="1440" height="900" loading="lazy">
-          </a>
-        </div>
-        <div class="case-body">
-          <p>
-            sending personal filenames and receipts to remote cloud APIs is slow, expensive, and a privacy leak.
-          </p>
-          <p>
-            <strong>laya-file-organizer</strong> uses a local non-autoregressive decision model running directly on your machine. 
-            categorizes files in under 35 milliseconds with zero cloud telemetry and transaction rollback safety.
-          </p>
-        </div>
-        <div class="case-links">
-          <a href="https://laya.sooraj.fun" target="_blank" rel="noopener" class="text-link primary">live site ↗</a>
-          <a href="project-laya.html" class="text-link">case study ↗</a>
-          <a href="https://github.com/whysooraj/laya-file-organizer" target="_blank" rel="noopener" class="text-link">github ↗</a>
-        </div>
-      </article>
-
-      <!-- Project: BeSynx -->
-      <article class="case-study">
-        <div class="case-meta">
-          <span class="case-tag">systems & p2p networking</span>
-          <span>·</span>
-          <span>rust · noise_xx · ed25519 · sqlite</span>
-          <span>·</span>
-          <span class="badge-live">live deployment</span>
-        </div>
-        <h2 class="case-title">
-          <a href="https://besynx.sooraj.fun" target="_blank" rel="noopener">besynx: local-first peer-to-peer browser sync.</a>
-        </h2>
-        <div class="case-preview">
-          <a href="https://besynx.sooraj.fun" target="_blank" rel="noopener" aria-label="visit besynx live site">
-            <img src="assets/projects/besynx.png" alt="besynx local-first peer-to-peer browser sync preview" width="1440" height="900" loading="lazy">
-          </a>
-        </div>
-        <div class="case-body">
-          <p>
-            local-first Rust daemon and Manifest-V3 browser extensions syncing history, tabs, and cookies over Noise_XX + Ed25519 encrypted P2P with SQLite storage and zero cloud servers.
-          </p>
-        </div>
-        <div class="case-links">
-          <a href="https://besynx.sooraj.fun" target="_blank" rel="noopener" class="text-link primary">live site ↗</a>
-          <a href="https://github.com/whysooraj/besynx" target="_blank" rel="noopener" class="text-link">github ↗</a>
-        </div>
-      </article>
-
-      <!-- Project: CodeWeaver -->
-      <article class="case-study">
-        <div class="case-meta">
-          <span class="case-tag">developer tooling</span>
-          <span>·</span>
-          <span>node.js stdlib · anthropic sse · oauth 2.0</span>
-          <span>·</span>
-          <span class="badge-live">open source</span>
-        </div>
-        <h2 class="case-title">
-          <a href="https://github.com/whysooraj/CodeWeaver" target="_blank" rel="noopener">codeweaver: claude code to gemini oauth proxy.</a>
-        </h2>
-        <div class="case-preview">
-          <a href="https://github.com/whysooraj/CodeWeaver" target="_blank" rel="noopener" aria-label="inspect codeweaver on github">
-            <img src="assets/projects/codeweaver.png" alt="codeweaver claude code to gemini oauth proxy preview" width="1440" height="900" loading="lazy">
-          </a>
-        </div>
-        <div class="case-body">
-          <p>
-            lightweight local proxy translating Anthropic Messages API calls to Google OAuth sessions with zero external dependencies and live schema conversion.
-          </p>
-        </div>
-        <div class="case-links">
-          <a href="https://github.com/whysooraj/CodeWeaver" target="_blank" rel="noopener" class="text-link primary">github ↗</a>
-        </div>
-      </article>
-
-      <!-- Project: BranchSim -->
-      <article class="case-study">
-        <div class="case-meta">
-          <span class="case-tag">computer architecture & systems</span>
-          <span>·</span>
-          <span>typescript · vite · cpu pipeline simulation</span>
-          <span>·</span>
-          <span class="badge-live">live deployment</span>
-        </div>
-        <h2 class="case-title">
-          <a href="https://branchsim.sooraj.fun" target="_blank" rel="noopener">branchsim: interactive cpu branch prediction simulator.</a>
-        </h2>
-        <div class="case-preview">
-          <a href="https://branchsim.sooraj.fun" target="_blank" rel="noopener" aria-label="visit branchsim live site">
-            <img src="assets/projects/branchsim.png" alt="branchsim interactive cpu branch prediction simulator preview" width="1440" height="900" loading="lazy">
-          </a>
-        </div>
-        <div class="case-body">
-          <p>
-            real-time educational CPU branch predictor simulator benchmarking 1-bit, 2-bit saturating counter, Bimodal, Gshare, and Tournament prediction algorithms with live cycle-accurate telemetry.
-          </p>
-        </div>
-        <div class="case-links">
-          <a href="https://branchsim.sooraj.fun" target="_blank" rel="noopener" class="text-link primary">live site ↗</a>
-          <a href="https://github.com/whysooraj/branch-prediction-simulator" target="_blank" rel="noopener" class="text-link">github ↗</a>
-        </div>
-      </article>
-
-      <!-- Project: Echoes in Orbit -->
-      <article class="case-study">
-        <div class="case-meta">
-          <span class="case-tag">creative tech & 3d web</span>
-          <span>·</span>
-          <span>three.js · react three fiber · next.js</span>
-          <span>·</span>
-          <span class="badge-live">live deployment</span>
-        </div>
-        <h2 class="case-title">
-          <a href="https://echo.sooraj.fun" target="_blank" rel="noopener">echoes in orbit: celestial anonymous message universe.</a>
-        </h2>
-        <div class="case-preview">
-          <a href="https://echo.sooraj.fun" target="_blank" rel="noopener" aria-label="visit echoes in orbit live site">
-            <img src="assets/projects/echoes-in-orbit.png" alt="echoes in orbit celestial anonymous message universe preview" width="1440" height="900" loading="lazy">
-          </a>
-        </div>
-        <div class="case-body">
-          <p>
-            immersive 3D web experience where anonymous thoughts exist as stars in an infinite, interactive galactic coordinate system.
-          </p>
-        </div>
-        <div class="case-links">
-          <a href="https://echo.sooraj.fun" target="_blank" rel="noopener" class="text-link primary">live site ↗</a>
-          <a href="https://github.com/whysooraj/echo-in-orbits" target="_blank" rel="noopener" class="text-link">github ↗</a>
-        </div>
-      </article>
-
-      <!-- Project 3: agent-setup -->
-      <article class="case-study">
-        <div class="case-meta">
-          <span class="case-tag">swe & devops tooling</span>
-          <span>·</span>
-          <span>bash · posix shell · unix</span>
-          <span>·</span>
-          <span class="badge-live">v1.0 release</span>
-        </div>
-        <h2 class="case-title">
-          <a href="project-agent-setup.html">a setup script that doesn't ruin your entire machine.</a>
-        </h2>
-        <div class="case-body">
-          <p>
-            setting up a new laptop or server usually means losing 4 hours debugging broken PATH exports and missing packages.
-          </p>
-          <p>
-            <strong>agent-setup</strong> is a zero-dependency, single-command orchestrator. 
-            strictly idempotent, checks what's already installed, and configures an entire production environment in under 40 seconds without touching existing dotfiles.
-          </p>
-        </div>
-        <div class="case-links">
-          <a href="project-agent-setup.html" class="text-link primary">read case study ↗</a>
-          <a href="https://github.com/whysooraj/agent-setup" target="_blank" rel="noopener" class="text-link">github ↗</a>
-        </div>
-      </article>
-
-      <!-- Project 4: Quanevac -->
-      <article class="case-study">
-        <div class="case-meta">
-          <span class="case-tag">algorithms & quantum research</span>
-          <span>·</span>
-          <span>python · graph optimization</span>
-          <span>·</span>
-          <span class="badge-pending">simulator in progress</span>
-        </div>
-        <h2 class="case-title">
-          <a href="project-quanevac.html">quantum pathfinding without setting your laptop on fire.</a>
-        </h2>
-        <div class="case-body">
-          <p>
-            simulating quantum algorithms on classical hardware makes state vectors double in memory with every single qubit added.
-          </p>
-          <p>
-            while researching emergency evacuation network optimization using quantum search heuristics, most of my time went into matrix dimension bounding and pruning state spaces to keep memory within limits.
-          </p>
-        </div>
-        <div class="case-links">
-          <a href="project-quanevac.html" class="text-link primary">read case study ↗</a>
-          <a href="https://github.com/whysooraj/Quanevac" target="_blank" rel="noopener" class="text-link">research repo ↗</a>
-        </div>
-      </article>
-
-    </section>
-
-    <!-- Warm Hug Follow-up Section -->
-    <section class="warm-hug reveal">
-      <div class="warm-hug-card">
-        <div class="warm-hug-lead">if you made it this far, thank you for reading.</div>
-        <p class="warm-hug-body">
-          building things is easy. building things that people actually love using, that stay snappy, and that leave someone with a smile is the part i care about.
-        </p>
-        <p class="warm-hug-body">
-          whether you're looking for someone to join your engineering team, want to debate why simple code always wins, or just want to crack open a cold can of Diet Coke in Vizag—i'd love to hear from you.
-        </p>
-        <div class="warm-hug-signoff">
-          <span class="handwritten-note">— sooraj :)</span>
-          <a href="mailto:whysooraj.official@gmail.com?subject=Hey%20Sooraj!" data-copy-email="whysooraj.official@gmail.com" class="warm-hug-mail">say hello ↗</a>
+        <div class="cap-item">
+          <h3>performance & craft</h3>
+          <p>Fixing clunky loading states, bloated dependencies, and confusing workflows that people usually tolerate.</p>
         </div>
       </div>
     </section>
 
-    <!-- Connect & Footer -->
-    <footer>
-      <div class="footer-inner">
-        <div>
-          <div id="footer-greeting" class="footer-greeting">talk soon :)</div>
-          <div class="footer-colophon">
-            <a href="https://github.com/whysooraj" target="_blank" rel="noopener">github</a>
-            <span>·</span>
-            <a href="https://linkedin.com/in/whysooraj" target="_blank" rel="noopener">linkedin</a>
-            <span>·</span>
-            <a href="mailto:whysooraj.official@gmail.com">email</a>
-            <span>·</span>
-            <a href="assets/resume-swe.pdf" download="Mouli_Sai_Santhosh_Sooraj_SWE_Resume.pdf">resume (swe/web)</a>
-            <span>·</span>
-            <a href="assets/resume-ai.pdf" download="Mouli_Sai_Santhosh_Sooraj_AI_Resume.pdf">resume (ai/ml)</a>
-            <span>·</span>
-            <a href="assets/resume.pdf" download="Mouli_Sai_Santhosh_Sooraj_Resume.pdf">resume (general)</a>
-            <span>·</span>
-            <a href="llms.txt" target="_blank">llms.txt</a>
+    <section id="work" class="section">
+      <div class="section-head">
+        <h2 class="section-title">selected work</h2>
+        <a href="work.html" class="nav-link">all projects</a>
+      </div>
+
+      <div class="project-list">
+        <article class="project-item">
+          <h3 class="project-title">
+            <a href="project-prism.html">prism: deterministic web layout inspection and codebase intelligence.</a>
+          </h3>
+          <div class="project-meta">
+            <span class="project-tag">developer tooling</span>
+            <span>typescript, playwright, ast, mcp</span>
           </div>
-        </div>
+          <p class="project-desc">An MCP server that measures box-model metrics, WCAG contrast, and AST symbol graphs so coding agents stop guessing.</p>
+          <a href="project-prism.html" class="project-preview" aria-label="read prism case study">
+            <img src="assets/projects/prism.png" alt="prism web layout inspection interface" loading="lazy">
+          </a>
+        </article>
 
-        <div id="ist-time" class="footer-time">
-          vizag · loading time...
+        <article class="project-item">
+          <h3 class="project-title">
+            <a href="project-dev-context.html">dev-context: persistent project memory across agent sessions.</a>
+          </h3>
+          <div class="project-meta">
+            <span class="project-tag">context engine</span>
+            <span>node, sqlite, fts5, mcp</span>
+          </div>
+          <p class="project-desc">Structured session handoffs, decision logs, and fast full-text search so long-running engineering tasks never start blind.</p>
+          <a href="project-dev-context.html" class="project-preview" aria-label="read dev-context case study">
+            <img src="assets/projects/dev-context.png" alt="dev-context memory and benchmark view" loading="lazy">
+          </a>
+        </article>
+
+        <article class="project-item">
+          <h3 class="project-title">
+            <a href="project-laya.html">laya: local-first intelligent file organizer.</a>
+          </h3>
+          <div class="project-meta">
+            <span class="project-tag">local ai</span>
+            <span>python, desktop, file systems</span>
+          </div>
+          <p class="project-desc">Categorizes and cleans cluttered directories locally without uploading personal files to third-party clouds.</p>
+          <a href="project-laya.html" class="project-preview" aria-label="read laya case study">
+            <img src="assets/projects/laya.png" alt="laya file organizer interface" loading="lazy">
+          </a>
+        </article>
+
+        <article class="project-item">
+          <h3 class="project-title">
+            <a href="project-spotify-roaster.html">spotify roaster: brutal, honest music taste critique.</a>
+          </h3>
+          <div class="project-meta">
+            <span class="project-tag">web app</span>
+            <span>react, spotify api, llm</span>
+          </div>
+          <p class="project-desc">Connects to your listening history and generates sharp, shareable roasts of your top tracks and genres.</p>
+          <a href="project-spotify-roaster.html" class="project-preview" aria-label="read spotify roaster case study">
+            <img src="assets/projects/spotify-roaster.png" alt="spotify roaster web app" loading="lazy">
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">get in touch</h2>
+      </div>
+      <div class="enquiry-box">
+        <p class="enquiry-text">
+          Looking for software engineering, web development, or AI/ML internships and roles. Reach out directly by email or grab a resume below.
+        </p>
+        <div class="enquiry-links">
+          <a href="mailto:whysooraj.official@gmail.com" class="btn-primary">whysooraj.official@gmail.com</a>
+          <button class="btn-secondary" data-copy-email="whysooraj.official@gmail.com">copy email</button>
         </div>
       </div>
-      <div class="hairline" style="margin-top: 32px; margin-bottom: 20px;"></div>
-      <p style="font-family: var(--mono); font-size: 11px; color: var(--dim); text-align: center;">
-        built from scratch with pure html, css & js · zero frameworks were harmed.
-      </p>
-    </footer>
+    </section>
 
   </main>
 
-  <!-- Interactive Scripts -->
-  <script src="sound.js?v=vizag"></script>
-  <script src="avatar.js?v=vizag"></script>
-  <script src="app.js?v=vizag"></script>
+  <footer class="container footer">
+    <span>sooraj, built in vizag, india.</span>
+    <div class="footer-links">
+      <a href="https://github.com/whysooraj" target="_blank" rel="noopener">github</a>
+      <a href="https://linkedin.com/in/whysooraj" target="_blank" rel="noopener">linkedin</a>
+      <a href="https://blog.sooraj.fun" target="_blank" rel="noopener">blog</a>
+      <a href="llms.txt">llms.txt</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="sound.js" defer></script>
+  <script src="avatar.js" defer></script>
+  <script src="app.js" defer></script>
 </body>
 </html>
