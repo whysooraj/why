@@ -256,4 +256,59 @@
       })
       .catch(() => {});
   }
+  // 6. GSAP Story & Scroll Choreography (zero render-blocking, GPU-only)
+  if (window.gsap && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    if (window.ScrollTrigger) {
+      window.gsap.registerPlugin(window.ScrollTrigger);
+    }
+
+    // Hero entrance stagger
+    const heroItems = document.querySelectorAll('.hero-title, .hero-bio, .hero-actions, .avatar-wrap');
+    if (heroItems.length) {
+      window.gsap.from(heroItems, {
+        y: 16,
+        opacity: 0,
+        duration: 0.55,
+        stagger: 0.08,
+        ease: 'power3.out',
+        clearProps: 'transform,opacity'
+      });
+    }
+
+    // Story / Case-study scroll progression
+    if (window.ScrollTrigger) {
+      document.querySelectorAll('.case-study, .human-text > p, .human-quote, .heatmap-card').forEach((el) => {
+        window.gsap.from(el, {
+          y: 18,
+          opacity: 0,
+          duration: 0.5,
+          ease: 'power2.out',
+          clearProps: 'transform,opacity',
+          scrollTrigger: {
+            trigger: el,
+            start: 'top 88%',
+            once: true
+          }
+        });
+      });
+
+      document.querySelectorAll('.human-media-grid').forEach((grid) => {
+        const cards = grid.querySelectorAll('.human-media-card');
+        if (!cards.length) return;
+        window.gsap.from(cards, {
+          y: 14,
+          opacity: 0,
+          duration: 0.45,
+          stagger: 0.07,
+          ease: 'power2.out',
+          clearProps: 'transform,opacity',
+          scrollTrigger: {
+            trigger: grid,
+            start: 'top 88%',
+            once: true
+          }
+        });
+      });
+    }
+  }
 })();
