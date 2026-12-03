@@ -15,7 +15,7 @@
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
-\input{glyphtounicode}
+\ifdefined\pdfglyphtounicode\input{glyphtounicode}\fi
 \usepackage[default]{lato}
 
 \pagestyle{fancy}
@@ -39,7 +39,7 @@
   \vspace{-5pt}\scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
 
-\pdfgentounicode=1
+\ifdefined\pdfgentounicode\pdfgentounicode=1\fi
 
 \newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
 \newcommand{\resumeSubheading}[4]{
@@ -133,7 +133,7 @@
       \resumeProjectHeading
           {\href{https://github.com/whysooraj/Quanevac}{\textbf{\underline{Quanevac}}} $|$ \emph{Python, PyTorch LSTM, Qiskit QAOA, FastAPI, OSRM}}{\href{https://github.com/whysooraj/Quanevac}{\underline{GitHub}}}
           \resumeItemListStart
-            \resumeItem{Built a PyTorch LSTM flood-risk forecaster predicting road-segment inundation probabilities at $T{+}0\text{h}$, $T{+}12\text{h}$, and $T{+}24\text{h}$ horizons to feed congestion-aware QUBO route formulation.}
+            \resumeItem{Built a PyTorch LSTM flood-risk forecaster predicting road-segment inundation probabilities at $T{+}0\mathrm{h}$, $T{+}12\mathrm{h}$, and $T{+}24\mathrm{h}$ horizons to feed congestion-aware QUBO route formulation.}
             \resumeItem{Integrated Qiskit Aer / \texttt{qiskit-ibm-runtime} QAOA solvers with OSRM road geometry and a FastAPI + React interactive corridor map.}
           \resumeItemListEnd
 
