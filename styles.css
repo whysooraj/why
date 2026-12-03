@@ -443,14 +443,28 @@ h1.hero-title {
 
 /* GitHub Heatmap */
 .heatmap-card {
+  position: relative;
   border: 1px solid var(--border);
   border-radius: 8px;
   background: var(--card-bg);
   padding: 16px;
   overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.heatmap-web {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 96px;
+  height: 96px;
+  color: var(--fg);
+  opacity: 0.1;
+  pointer-events: none;
 }
 
 .heatmap-img {
+  position: relative;
   width: 100%;
   min-width: 540px;
   height: auto;
@@ -458,7 +472,7 @@ h1.hero-title {
 }
 
 html.dark .heatmap-img {
-  filter: invert(0.92) hue-rotate(180deg) contrast(1.05);
+  filter: brightness(1.1) contrast(1.08);
 }
 
 .heatmap-foot {
