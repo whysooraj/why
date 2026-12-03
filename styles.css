@@ -1117,6 +1117,18 @@ a.human-chip:hover {
   transform: translateY(-1px);
 }
 
+.spotify-embed-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+@media (max-width: 640px) {
+  .spotify-embed-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 .human-media-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
