@@ -610,7 +610,6 @@ canvas#avatar-canvas {
   font-size: 13px;
   padding: 6px 12px;
   border-radius: 14px;
-  white-space: nowrap;
   pointer-events: none;
   opacity: 0;
   transform: translateY(6px);
