@@ -409,6 +409,53 @@ h1.hero-title {
   transform: scale(0.95);
 }
 
+/* Route Progress Bar */
+#route-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 100%;
+  background: var(--fg);
+  transform: scaleX(0);
+  transform-origin: left;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+}
+
+#route-progress.active {
+  opacity: 1;
+}
+
+/* Scroll Reveal */
+.reveal {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.reveal-pending {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+.reveal.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal.reveal-pending {
+    opacity: 1;
+    transform: none;
+  }
+  #route-progress {
+    display: none;
+  }
+}
+
 /* Stack & Open Source Strip */
 .stack-strip {
   display: flex;
@@ -433,6 +480,7 @@ h1.hero-title {
 .stack-item:hover {
   border-color: var(--dim);
   color: var(--fg);
+  transform: translateY(-1px);
 }
 
 .stack-item svg {

@@ -2,6 +2,49 @@
 (function () {
   'use strict';
 
+  // 0. Top Route Progress Bar + Scroll Reveal
+  const progressBar = document.createElement('div');
+  progressBar.id = 'route-progress';
+  document.body.appendChild(progressBar);
+
+  function triggerProgress(targetScale) {
+    progressBar.classList.add('active');
+    progressBar.style.transform = `scaleX(${targetScale})`;
+  }
+
+  triggerProgress(0.7);
+  window.addEventListener('load', () => {
+    triggerProgress(1);
+    setTimeout(() => {
+      progressBar.classList.remove('active');
+      setTimeout(() => { progressBar.style.transform = 'scaleX(0)'; }, 250);
+    }, 180);
+  });
+
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a[href]');
+    if (!link) return;
+    const href = link.getAttribute('href');
+    if (href && !href.startsWith('#') && !href.startsWith('mailto:') && !link.hasAttribute('download') && link.target !== '_blank') {
+      triggerProgress(0.65);
+    }
+  });
+
+  const reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    reveals.forEach((el) => el.classList.add('reveal-pending'));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.remove('reveal-pending');
+          entry.target.classList.add('reveal-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+    reveals.forEach((el) => io.observe(el));
+  }
+
   // 1. Theme Management (with View Transitions if supported)
   const themeBtn = document.getElementById('theme-toggle');
   const html = document.documentElement;
