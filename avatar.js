@@ -317,13 +317,20 @@
 
   // Witty Spidey quotes when poked
   const quotes = [
-    'my spidey sense tingled.',
-    'listening to lofi while shipping.',
-    'with great power comes great debugging.',
-    'careful, i made that.',
-    'thwip! 🕸️',
-    "don't leave me on read.",
-    'talk soon :)'
+    "what? do i have something on my mask?",
+    "easy with the poking. sensitive spider.",
+    "i'm listening. probably.",
+    "you know i can hear you, right?",
+    "okay, now i'm curious.",
+    "is this your way of saying hello?",
+    "wow. persistent. i respect that.",
+    "i'd shake your hand, but... web situation.",
+    "you've got a lot of free time, huh?",
+    "alright, we're officially acquainted.",
+    "so... got any actual crime to report?",
+    "i should probably get back to saving new york.",
+    "you again? starting to think you like me.",
+    "fine. one more. make it count."
   ];
   let quoteIndex = 0;
   let bubbleTimeout = null;
@@ -354,19 +361,33 @@
 
   // Funny jokes when switching themes
   const darkJokes = [
-    'stealth suit engaged.',
-    'ah, my retinas thank you.',
-    'symbiote mode... minus the drama.',
-    'turning off lights to save on the electric bill.',
-    'night patrol. time to hunt bugs.'
+    "ooh, dramatic.",
+    "lights out?",
+    "now we're talking.",
+    "the city looks better like this.",
+    "black suit energy.",
+    "my eyes appreciate you.",
+    "entering night patrol.",
+    "a little symbiote never hurt.",
+    "okay, this is actually nice.",
+    "don't worry, i'm still friendly.",
+    "darkness suits me.",
+    "shall we keep it this way?"
   ];
 
   const lightJokes = [
-    'flashbang! my retinas!',
-    'who turned on the sun? i was coding.',
-    'day patrol begins. someone get me sunscreen.',
-    'ah, daylight mode. maximum visibility.',
-    'my spidey lenses were not calibrated for this much photon.'
+    "oh. hello, sunlight.",
+    "whoa, easy.",
+    "my eyes!",
+    "that's bright.",
+    "day patrol, i guess.",
+    "back to being the friendly neighborhood spidey.",
+    "did someone open the curtains?",
+    "vitamin d time.",
+    "i can see my future again.",
+    "okay, i'm awake.",
+    "the city looks nice today.",
+    "let's keep the lights on."
   ];
 
   let darkJokeIdx = 0;
