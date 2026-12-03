@@ -32,16 +32,14 @@
 
   const reveals = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    reveals.forEach((el) => el.classList.add('reveal-pending'));
     const io = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.remove('reveal-pending');
           entry.target.classList.add('reveal-visible');
           io.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+    }, { threshold: 0.05 });
     reveals.forEach((el) => io.observe(el));
   }
 
