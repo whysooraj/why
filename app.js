@@ -215,12 +215,10 @@
       .then((r) => r.json())
       .then((d) => {
         const rapid = d.chess_rapid?.last?.rating;
-        const blitz = d.chess_blitz?.last?.rating;
         const bullet = d.chess_bullet?.last?.rating;
         const parts = [];
         if (rapid) parts.push(`${rapid} rapid`);
-        if (blitz) parts.push(`${blitz} blitz`);
-        if (!parts.length && bullet) parts.push(`${bullet} bullet`);
+        if (bullet) parts.push(`${bullet} bullet`);
         chessEloEl.textContent = parts.length ? parts.join(' / ') : 'unrated';
       })
       .catch(() => { chessEloEl.textContent = 'unavailable'; });
