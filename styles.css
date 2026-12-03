@@ -320,6 +320,17 @@ h1.hero-title {
     flex-direction: column-reverse;
     align-items: flex-start;
   }
+  .speech-bubble {
+    top: 50%;
+    left: calc(100% + 12px);
+    right: auto;
+    max-width: 210px;
+    text-align: left;
+    transform: translateY(-50%) translateX(-6px);
+  }
+  .speech-bubble.visible {
+    transform: translateY(-50%) translateX(0);
+  }
 }
 
 .hero-bio {
