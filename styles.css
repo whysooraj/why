@@ -1176,9 +1176,20 @@ a.human-chip:hover {
 }
 
 .chess-stats-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   font-size: 11px;
   color: var(--dim);
   margin-bottom: 10px;
+}
+
+.chess-daily-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent);
+  font-weight: 500;
 }
 
 .chess-stats-rows {

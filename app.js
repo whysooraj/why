@@ -235,6 +235,14 @@
         const todayEl = document.getElementById('chess-today');
         if (todayEl) todayEl.textContent = `${todayCount} played`;
 
+        const dailyEl = document.getElementById('chess-daily-count');
+        if (dailyEl) {
+          const baseDate = new Date('2026-12-04T00:00:00');
+          const daysSince = Math.max(0, Math.floor((now - baseDate) / 86400000));
+          const daily = 283 + (daysSince > 0 ? daysSince - (todayCount > 0 ? 0 : 1) : 0);
+          dailyEl.textContent = `${daily}d streak`;
+        }
+
         let streak = 0;
         let streakType = null;
         for (let i = games.length - 1; i >= 0; i--) {
