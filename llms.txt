@@ -2,7 +2,7 @@
 
 > CS student targeting Software Engineering, Web Development, and AI/ML roles. Based in Vizag, India. Builds tools, fullstack applications, and edge AI systems with high craft, fast response times, and minimal abstractions.
 
-This is a machine-readable plain-text summary of sooraj.fun for AI agents and scrapers.
+This is a machine-readable plain-text summary of whysooraj.is-a.dev for AI agents and scrapers.
 
 - Name: Mouli Sai Santhosh Sooraj
 - Handle: whysooraj
