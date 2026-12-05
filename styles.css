@@ -1192,6 +1192,26 @@ a.human-chip:hover {
   font-weight: 500;
 }
 
+.human-heading {
+  font-family: var(--serif);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+  margin: 36px 0 10px;
+}
+
+.human-accent-block {
+  border-left: 2px solid var(--accent);
+  padding-left: 16px;
+  margin: 32px 0;
+}
+
+.human-accent-block .human-heading {
+  margin-top: 0;
+}
+
 .chess-stats-rows {
   display: flex;
   flex-direction: column;
