@@ -1212,6 +1212,11 @@ a.human-chip:hover {
   margin-top: 0;
 }
 
+.hero-highlight {
+  border-left: 2px solid var(--accent);
+  padding-left: 14px;
+}
+
 .chess-stats-rows {
   display: flex;
   flex-direction: column;
