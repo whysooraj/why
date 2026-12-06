@@ -847,6 +847,8 @@ html.dark .case-preview:hover {
   color: var(--fg-muted);
   font-size: 15px;
   line-height: 1.7;
+  border-left: 2px solid var(--accent);
+  padding-left: 14px;
 }
 
 .case-body p + p {
